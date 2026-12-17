@@ -1,0 +1,25 @@
+KERKENEZ AR – KURULUM
+
+Klasörde olması gerekenler:
+  index.html      -> AR sayfası
+  kerkenez.glb    -> kuş + dal + animasyonlar (Blender'dan)
+  targets.mind    -> tetikleyici görselin MindAR dosyası
+  kerkenez.mp3    -> seslendirme (isteğe bağlı; yoksa sadece altyazı çıkar)
+
+1) targets.mind dosyasını oluştur
+   - https://hiukim.github.io/mind-ar-js-doc/tools/compile adresini aç
+   - Tetikleyici görseli sürükle, "Start" de, bitince "Download compiled" ile indir
+   - İnen dosyayı "targets.mind" adıyla bu klasöre koy
+
+2) Seslendirme
+   - seslendirme_metni.txt'yi oku/kaydet, "kerkenez.mp3" adıyla bu klasöre koy
+   - Altyazılar sesin süresine göre otomatik dağıtılır
+
+3) Yayınla (kamera yalnızca HTTPS'te çalışır)
+   - En kolayı: https://app.netlify.com/drop adresine bu klasörü sürükle-bırak
+   - Ya da GitHub Pages
+   - Çıkan adresi telefonda aç (ya da QR koda çevirip kitapçığa bas)
+
+4) Ayarlar index.html'in başında:
+   - OLCEK: kuşun sayfaya göre büyüklüğü
+   - METIN: altyazı satırları
